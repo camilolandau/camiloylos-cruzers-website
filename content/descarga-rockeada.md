@@ -1,45 +1,64 @@
 ---
-title: "Descarga Rockeada — Press Kit"
-description: "Press materials for Descarga Rockeada by Camilo y los Cruzers"
+title: "Descargas Rockeadas — Press Kit"
+description: "Press materials for Descargas Rockeadas by Camilo y los Cruzers"
 showDate: false
 showReadingTime: false
 showWordCount: false
 showTableOfContents: false
 ---
 
-## Descarga Rockeada
+## Descargas Rockeadas
 
 **Camilo y los Cruzers**\
-Single — Out June 12, 2025 on Round Whirled Records
+12" 45 — Round Whirled Records
 
 **Camilo y los Cruzers** is a project born from the mission to explore the rich intersections of Latin and Black music. Led by Grammy-nominated guitarist Camilo Landau, the project invites an all-star collective of musicians from distinct communities to collaborate in an open, improvisational setting. The name invokes *cruzando fronteras* — crossing borders — and cruising through historic moments of cultural mixing, from Chicano Soul to modern-day psychedelia.
 
-**"Descarga Rockeada"** is exactly what the name says: a descarga, the Cuban version of a jam session, but rocked out. It's part of the **Sala Sessions**, a series recorded live in Camilo's living room in Alameda, California. The concept is simple: invite friends over, cook some food, set up microphones in the sala, hit record, and go for it. Just musicians connecting in musical conversation.
+*Descargas Rockeadas* is the debut vinyl release: a 12" 45 featuring three tracks from the **Sala Sessions**, a series recorded live in Camilo's living room in Alameda, California. The concept is simple: invite friends over, cook some food, set up microphones in the sala, hit record, and go for it. Just musicians connecting in musical conversation.
 
-The lineup on this track is a dream rhythm section. **Karl Perazzo**, best known as Santana's longtime percussionist, anchors the groove on congas. **Darian Gray** holds it down on drums while **Jeremiah Haynes** plays Farfisa organ and synth bass, filling out the harmonic landscape with vintage texture and psychedelic soul. Camilo drives the session on electric guitar, steering the improvisational arc from simmering tension into full-blown eruption.
+The lineup is a dream rhythm section. **Karl Perazzo**, best known as Santana's longtime percussionist, anchors the groove on congas. **Darian Gray** holds it down on drums while **Jeremiah Haynes** plays Farfisa organ and synth bass, filling out the harmonic landscape with vintage texture and psychedelic soul. Camilo drives the session on electric guitar, steering the improvisational arc from simmering tension into full-blown eruption.
 
-The inspiration behind the track is the descarga itself — the idea that when you put musicians with deep roots in different traditions in the same room and let them play with a wide-open format, something new can emerge. "Descarga Rockeada" channels that spirit of collaboration and sharing: it's the sound of Black and Latin musical traditions colliding in a living room over a home-cooked meal, each player bringing their own voice to a conversation with no predetermined outcome.
-
-The result is kinetic and unpredictable, a journey that moves from a hypnotic conga-and-organ grooves into raw guitar freakout, all held together by the trust between musicians who've known each other and played together in different formats for years. It's live music in the purest sense: no safety net, no second takes, just the moment.
+The result is kinetic and unpredictable — the sound of Black and Latin musical traditions colliding in a living room over a home-cooked meal, each player bringing their own voice to a conversation with no predetermined outcome. No safety net, no second takes, just the moment.
 
 ![Descarga Rockeada cover art](/descarga-rockeada-cover.jpg)
 
 ---
 
-## Downloads
+## Track Listing
 
-- [Cover Art (JPG)](/descarga-rockeada-cover.jpg)
-- [Liner Notes (PDF)](/descarga-rockeada-liner-notes.pdf)
-- [Audio — MP3 320kbps](/descarga-rockeada.mp3)
-- [Audio — M4A](/descarga-rockeada.m4a)
+1. **Descarga Rockeada** — Out now
+2. **Severance Mambo** — Out July 31, 2026
+3. **Psychedelic Chicken Feet** — Out August 14, 2026
 
 ---
 
-## Stream
+## Downloads
 
-{{< bandcamp type="track" id="4071222220" >}}
+### Descarga Rockeada
+- [Audio — MP3 320kbps](/descarga-rockeada.mp3)
+- [Audio — M4A](/descarga-rockeada.m4a)
 
-*Sorry, this track is not yet available. Streaming available June 12, 2025 on all platforms and [Bandcamp](https://roundwhirledrecords.bandcamp.com).*
+### Severance Mambo
+- [Audio — MP3 320kbps](/severance-mambo.mp3)
+
+### Psychedelic Chicken Feet
+- [Audio — MP3 320kbps](/psychedelic-chicken-feet.mp3)
+
+### Press Materials
+- [Cover Art (JPG)](/descarga-rockeada-cover.jpg)
+- [Liner Notes (PDF)](/descarga-rockeada-liner-notes.pdf)
+
+---
+
+## Listen
+
+{{< onerpm url="https://onerpm.link/descargarockeada" >}}
+
+- [Spotify](https://open.spotify.com/track/4uECd1DpBiItfhe0tOosvu)
+- [Apple Music](https://music.apple.com/us/album/descarga-rockeada/6774178739?i=6774178740)
+- [Pandora](https://www.pandora.com/artist/camilo-y-los-cruzers/descarga-rockeada/ALnJwhZc4kJdjcP)
+- [Tidal](https://tidal.com/album/528699420)
+- [Bandcamp](https://roundwhirledrecords.bandcamp.com)
 
 ---
 
