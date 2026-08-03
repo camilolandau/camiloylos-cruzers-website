@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Camilo y los Cruzers — One Sheet</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Bitter:wght@700&display=swap" rel="stylesheet">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'DM Sans', sans-serif; background: #faf6f1; color: #1a1a1a; line-height: 1.6; }
+.onesheet { max-width: 900px; margin: 0 auto; padding: 40px 24px; }
+
+/* Header */
+.header { text-align: center; margin-bottom: 48px; }
+.header img { width: 100%; max-width: 900px; border-radius: 12px; margin-bottom: 24px; object-fit: cover; max-height: 400px; }
+.header h1 { font-family: 'Bitter', serif; font-size: 2.4em; color: #b42814; margin-bottom: 8px; }
+.header .tagline { font-size: 1.1em; color: #555; font-style: italic; }
+.header .genre-tags { margin-top: 12px; }
+.header .genre-tags span { display: inline-block; background: #b4281415; color: #b42814; padding: 4px 14px; border-radius: 20px; font-size: 0.85em; margin: 4px; font-weight: 500; }
+
+/* Bio */
+.bio { margin-bottom: 48px; font-size: 1.05em; color: #333; }
+.bio p { margin-bottom: 12px; }
+
+/* Stats */
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; margin-bottom: 48px; }
+.stat { background: #fff; border: 1px solid #e8e0d8; border-radius: 10px; padding: 20px; text-align: center; }
+.stat .number { font-size: 1.8em; font-weight: 700; color: #b42814; }
+.stat .label { font-size: 0.8em; color: #777; text-transform: uppercase; letter-spacing: 1px; margin-top: 4px; }
+
+/* Releases */
+.releases { margin-bottom: 48px; }
+.releases h2 { font-family: 'Bitter', serif; font-size: 1.5em; color: #203e26; margin-bottom: 20px; }
+.release-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+.release { background: #fff; border: 1px solid #e8e0d8; border-radius: 10px; overflow: hidden; }
+.release img { width: 100%; aspect-ratio: 1; object-fit: cover; }
+.release .info { padding: 16px; }
+.release .title { font-weight: 700; font-size: 1.05em; }
+.release .meta { font-size: 0.85em; color: #777; margin-top: 4px; }
+
+/* Platforms */
+.platforms { margin-bottom: 48px; }
+.platforms h2 { font-family: 'Bitter', serif; font-size: 1.5em; color: #203e26; margin-bottom: 20px; }
+.platform-links { display: flex; flex-wrap: wrap; gap: 12px; }
+.platform-links a { display: inline-flex; align-items: center; gap: 8px; background: #fff; border: 1px solid #e8e0d8; border-radius: 8px; padding: 10px 18px; text-decoration: none; color: #1a1a1a; font-weight: 500; font-size: 0.95em; transition: border-color 0.2s; }
+.platform-links a:hover { border-color: #b42814; }
+
+/* Shows */
+.shows { margin-bottom: 48px; }
+.shows h2 { font-family: 'Bitter', serif; font-size: 1.5em; color: #203e26; margin-bottom: 20px; }
+.show { background: #fff; border: 1px solid #e8e0d8; border-radius: 10px; padding: 20px; margin-bottom: 12px; display: flex; gap: 20px; align-items: center; }
+.show .date { font-family: 'Bitter', serif; font-size: 1.3em; color: #b42814; min-width: 80px; text-align: center; }
+.show .date .month { font-size: 0.6em; text-transform: uppercase; letter-spacing: 1px; color: #777; display: block; }
+.show .details .venue { font-weight: 700; }
+.show .details .location { font-size: 0.9em; color: #555; }
+
+/* Musicians */
+.musicians { margin-bottom: 48px; }
+.musicians h2 { font-family: 'Bitter', serif; font-size: 1.5em; color: #203e26; margin-bottom: 20px; }
+.musician-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; }
+.musician { background: #fff; border: 1px solid #e8e0d8; border-radius: 10px; padding: 16px; }
+.musician .name { font-weight: 700; }
+.musician .role { font-size: 0.85em; color: #777; }
+.musician .credits { font-size: 0.8em; color: #999; margin-top: 4px; }
+
+/* Contact */
+.contact { background: #203e26; color: #fff; border-radius: 12px; padding: 32px; text-align: center; }
+.contact h2 { font-family: 'Bitter', serif; font-size: 1.5em; margin-bottom: 16px; }
+.contact a { color: #7ee787; }
+.contact .row { margin-bottom: 8px; }
+.contact .label { font-size: 0.8em; text-transform: uppercase; letter-spacing: 1px; color: #aaa; }
+
+/* PDF link */
+.pdf-download { text-align: center; margin-top: 32px; }
+.pdf-download a { display: inline-block; background: #b42814; color: #fff; padding: 12px 28px; border-radius: 8px; text-decoration: none; font-weight: 700; }
+</style>
+</head>
+<body>
+<div class="onesheet">
+
+<div class="header">
+  <img src="/images/jeremiah_with_camilo_and_karl.JPG" alt="Camilo y los Cruzers — Jeremiah, Camilo, and Karl">
+  <h1>Camilo y los Cruzers</h1>
+  <p class="tagline">Latin & Psychedelic Soul Descargas — Live from the Sala</p>
+  <div class="genre-tags">
+    <span>Latin</span>
+    <span>Psychedelic Soul</span>
+    <span>Afro-Cuban Funk</span>
+    <span>Improvisation</span>
+  </div>
+</div>
+
+<div class="bio">
+  <p>Camilo y los Cruzers is a project born from the mission to explore the rich intersections of Latin and Black music. Led by Grammy-nominated guitarist <strong>Camilo Landau</strong>, the project invites an all-star collective of musicians from distinct communities to collaborate in an open, improvisational setting.</p>
+  <p>The name invokes <em>cruzando fronteras</em> — crossing borders — and cruising through historic moments of cultural mixing, from Chicano Soul to modern-day psychedelia. Their debut vinyl <em>Descargas Rockeadas</em> was recorded live in one take — no overdubs, no safety net — as part of the Sala Sessions in Alameda, California. Produced by many-time Grammy-nominated producer <strong>Greg Landau</strong>.</p>
+</div>
+
+<div class="stats">
+  <div class="stat">
+    <div class="number">92K+</div>
+    <div class="label">Total Streams</div>
+  </div>
+  <div class="stat">
+    <div class="number">40+</div>
+    <div class="label">Countries</div>
+  </div>
+  <div class="stat">
+    <div class="number">4</div>
+    <div class="label">Shazams (4 wks)</div>
+  </div>
+  <div class="stat">
+    <div class="number">26</div>
+    <div class="label">Platforms</div>
+  </div>
+</div>
+
+<div class="releases">
+  <h2>Current Release</h2>
+  <div class="release-grid">
+    <div class="release">
+      <img src="/descarga-rockeada-cover.jpg" alt="Descargas Rockeadas cover">
+      <div class="info">
+        <div class="title">Descargas Rockeadas</div>
+        <div class="meta">12" 45 — Round Whirled Records — 2026</div>
+        <div class="meta" style="margin-top:8px;">
+          1. Descarga Rockeada<br>
+          2. Severance Mambo<br>
+          3. Psychedelic Chicken Feet
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="platforms">
+  <h2>Listen</h2>
+  <div class="platform-links">
+    <a href="https://open.spotify.com/artist/6twdfmUnnqz2HEASQxbTCU">Spotify</a>
+    <a href="https://music.apple.com/us/artist/camilo-y-los-cruzers/6773518724">Apple Music</a>
+    <a href="https://www.pandora.com/artist/camilo-y-los-cruzers/descarga-rockeada/ALnJwhZc4kJdjcP">Pandora</a>
+    <a href="https://camiloyloscruzers.bandcamp.com">Bandcamp</a>
+    <a href="https://tidal.com/album/528699420">Tidal</a>
+  </div>
+</div>
+
+<div class="shows">
+  <h2>Upcoming Shows</h2>
+  <div class="show">
+    <div class="date"><span class="month">Aug</span>14</div>
+    <div class="details">
+      <div class="venue">Secret Speakeasy Show</div>
+      <div class="location">San Francisco, CA</div>
+    </div>
+  </div>
+  <div class="show">
+    <div class="date"><span class="month">Aug</span>15</div>
+    <div class="details">
+      <div class="venue">Yerba Buena Gardens Festival</div>
+      <div class="location">Yerba Buena Gardens, San Francisco, CA — 2:00 PM</div>
+    </div>
+  </div>
+  <div class="show">
+    <div class="date"><span class="month">Aug</span>16</div>
+    <div class="details">
+      <div class="venue">Private Party</div>
+      <div class="location">Alameda, CA</div>
+    </div>
+  </div>
+</div>
+
+<div class="musicians">
+  <h2>The Band</h2>
+  <div class="musician-list">
+    <div class="musician">
+      <div class="name">Camilo Landau</div>
+      <div class="role">Guitar, Bandleader</div>
+      <div class="credits">Grammy-nominated</div>
+    </div>
+    <div class="musician">
+      <div class="name">Karl Perazzo</div>
+      <div class="role">Congas, Percussion</div>
+      <div class="credits">Santana</div>
+    </div>
+    <div class="musician">
+      <div class="name">Darian Gray</div>
+      <div class="role">Drums</div>
+      <div class="credits">Booker T, Fantastic Negrito</div>
+    </div>
+    <div class="musician">
+      <div class="name">Jeremiah Haynes</div>
+      <div class="role">Farfisa Organ, Synth Bass</div>
+    </div>
+  </div>
+</div>
+
+<div class="contact">
+  <h2>Contact</h2>
+  <div class="row"><span class="label">Management</span><br>Cindy Clawford — <a href="mailto:cindy.clawford@icloud.com">cindy.clawford@icloud.com</a></div>
+  <div class="row"><span class="label">Label</span><br>Round Whirled Records — <a href="mailto:roundwhirledrecords@gmail.com">roundwhirledrecords@gmail.com</a></div>
+  <div class="row"><span class="label">Web</span><br><a href="https://camiloyloscruzers.com">camiloyloscruzers.com</a></div>
+</div>
+
+<div class="pdf-download">
+  <a href="/Camilo_y_los_Cruzers_Onesheet.pdf" download>Download PDF</a>
+</div>
+
+</div>
+</body>
+</html>

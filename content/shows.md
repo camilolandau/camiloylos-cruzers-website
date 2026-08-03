@@ -22,9 +22,13 @@ title: "Upcoming Shows"
 
 ## Secret Speakeasy Underground Show
 *   **Date:** August 14th, 2026
-*   **Location:** Secret SF location — sign up for our email list for the address!
+*   **Location:** Call 678-VELVET-8 for the address and password
 
 {{< add-to-calendar title="Camilo y los Cruzers — Secret Speakeasy Underground Show" date="2026-08-14" location="San Francisco, CA (secret location)" >}}
+
+![Secret Speakeasy Party flyer](/images/IMG_2586.jpeg)
+
+![Speakeasy venue](/images/IMG_2523.jpeg)
 
 {{< kit-form >}}
 
