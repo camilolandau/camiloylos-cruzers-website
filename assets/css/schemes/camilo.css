@@ -1,11 +1,11 @@
 /* Camilo y los Cruzers — warm neutrals, terracotta orange, tropical green */
 :root {
-  /* Warm cream neutrals */
-  --color-neutral: 252, 249, 242;
-  --color-neutral-50: 252, 249, 242;
-  --color-neutral-100: 248, 243, 232;
-  --color-neutral-200: 238, 230, 214;
-  --color-neutral-300: 220, 210, 190;
+  /* Rich parchment / marigold neutrals */
+  --color-neutral: 255, 243, 214;
+  --color-neutral-50: 255, 243, 214;
+  --color-neutral-100: 252, 232, 190;
+  --color-neutral-200: 245, 216, 160;
+  --color-neutral-300: 232, 196, 128;
   --color-neutral-400: 180, 168, 148;
   --color-neutral-500: 140, 128, 110;
   --color-neutral-600: 108, 98, 82;

@@ -22,7 +22,7 @@
   {{- if $date -}}
   <a href="data:text/calendar;charset=utf-8,BEGIN%3AVCALENDAR%0AVERSION%3A2.0%0APRODID%3A-//CamiloYLosCruzers//EN%0ABEGIN%3AVEVENT%0ASUMMARY%3A{{ $title | urlquery }}%0A{{ with $time }}DTSTART%3A{{ replaceRE "-" "" $date }}T{{ replaceRE ":" "" . }}00%0ADTEND%3A{{ replaceRE "-" "" $date }}T{{ replaceRE ":" "" ($endtime | default "1600") }}00%0A{{ else }}DTSTART%3BVALUE%3DDATE%3A{{ replaceRE "-" "" $date }}%0A{{ end }}DESCRIPTION%3A{{ $details | urlquery }}%0A{{ with $location }}LOCATION%3A{{ . | urlquery }}%0A{{ end }}END%3AVEVENT%0AEND%3AVCALENDAR" download="camilo-y-los-cruzers-{{ $title | urlize }}.ics" class="cal-btn" style="display: inline-flex; align-items: center; gap: 6px; font-family: 'DM Sans', sans-serif; font-size: 13px; padding: 6px 14px; border-radius: 4px; background: rgb(210, 88, 36); color: white; text-decoration: none; transition: background 0.2s;">
     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-    Download .ics
+    iCal / Outlook
   </a>
   {{- end -}}
 </div>
