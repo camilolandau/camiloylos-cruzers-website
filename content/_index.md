@@ -8,15 +8,30 @@ Camilo y los Cruzers is the latest project from quixotic multi-instrumentalist [
 
 ---
 
-<a href="https://www.npr.org/2026/08/05/nx-s1-5919629/anas-summer-playlist"><img src="/images/heard-it-on-npr.png" alt="I heard it on NPR" style="max-width: 160px; width: 40%; margin: 0 auto; display: block; border-radius: 8px;"></a>
-
-> *"A curious, very interesting, a lot of fun rhythmic interplay... when he sent me the track, I just immediately knew I had to find a place for this."*
-> — **Felix Contreras**, NPR Alt.Latino
-
-[![KALW Public Media](/images/kalw-logo.webp){style="height: 36px; width: auto; margin: 16px auto 8px; display: block;"}](https://www.kalw.org/kalw-music/2026-08-13/yerba-buena-festival-where-you-can-still-stumble-onto-music-poetry-and-magic)
-
-> *"Bay Area musical heavyweight"*
-> — **Stephanie Reist**, [KALW Public Media](https://www.kalw.org/kalw-music/2026-08-13/yerba-buena-festival-where-you-can-still-stumble-onto-music-poetry-and-magic)
+<div style="background: #fff; border: 1px solid #e8e0d8; border-radius: 10px; padding: 28px 32px; margin: 0 auto; max-width: 700px;">
+  <div style="display: flex; align-items: center; gap: 20px;">
+    <a href="https://www.npr.org/2026/08/05/nx-s1-5919629/anas-summer-playlist">
+      <img src="/images/heard-it-on-npr.png" alt="I heard it on NPR" style="height: 50px; width: auto; border-radius: 6px;">
+    </a>
+    <div>
+      <blockquote style="border-left: 3px solid #b42814; padding-left: 16px; margin: 0; font-style: italic; color: #333; line-height: 1.7;">
+        "A curious, very interesting, a lot of fun rhythmic interplay... when he sent me the track, I just immediately knew I had to find a place for this."
+      </blockquote>
+      <p style="margin-top: 8px; font-size: 0.9em; color: #555;">— <strong>Felix Contreras</strong>, NPR Alt.Latino (<a href="https://www.npr.org/2026/08/05/nx-s1-5919629/anas-summer-playlist" style="color: #b42814;">Listen</a>)</p>
+    </div>
+  </div>
+  <div style="margin-top: 24px; padding-top: 24px; border-top: 1px solid #e8e0d8; display: flex; align-items: center; gap: 20px;">
+    <a href="https://www.kalw.org/kalw-music/2026-08-13/yerba-buena-festival-where-you-can-still-stumble-onto-music-poetry-and-magic">
+      <img src="/images/kalw-logo.webp" alt="KALW Public Media" style="height: 36px; width: auto;">
+    </a>
+    <div>
+      <blockquote style="border-left: 3px solid #b42814; padding-left: 16px; margin: 0; font-style: italic; color: #333; line-height: 1.7;">
+        "Bay Area musical heavyweight"
+      </blockquote>
+      <p style="margin-top: 8px; font-size: 0.9em; color: #555;">— <strong>Stephanie Reist</strong>, KALW Public Media (<a href="https://www.kalw.org/kalw-music/2026-08-13/yerba-buena-festival-where-you-can-still-stumble-onto-music-poetry-and-magic" style="color: #b42814;">Read</a>)</p>
+    </div>
+  </div>
+</div>
 
 ---
 
