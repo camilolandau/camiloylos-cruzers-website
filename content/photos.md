@@ -2,6 +2,23 @@
 title: "Photos"
 ---
 
+## Yerba Buena Gardens Festival — August 2026
+
+{{< gallery >}}
+<figure><img src="/images/ybgf-2026-4.jpg" alt="Camilo Landau smiling on stage with the San Francisco skyline behind him" /><figcaption>Yerba Buena Gardens Festival, August 2026</figcaption></figure>
+<figure><img src="/images/ybgf-2026-3.jpg" alt="Camilo leaning back mid-song at Yerba Buena Gardens" /><figcaption>Yerba Buena Gardens Festival, August 2026</figcaption></figure>
+<figure><img src="/images/ybgf-2026-9.jpg" alt="Camilo Landau deep in a guitar solo" /><figcaption>Yerba Buena Gardens Festival, August 2026</figcaption></figure>
+<figure><img src="/images/ybgf-2026-1.jpg" alt="Keys and guitar together on stage, rose on the mic stand" /><figcaption>Yerba Buena Gardens Festival, August 2026</figcaption></figure>
+<figure><img src="/images/ybgf-2026-5.jpg" alt="Keys and guitar with the San Francisco skyline behind" /><figcaption>Yerba Buena Gardens Festival, August 2026</figcaption></figure>
+<figure><img src="/images/ybgf-2026-10.jpg" alt="Keyboards and guitar under a big sky at Yerba Buena Gardens" /><figcaption>Yerba Buena Gardens Festival, August 2026</figcaption></figure>
+<figure><img src="/images/ybgf-2026-6.jpg" alt="Guitar and hand percussion trading off on stage" /><figcaption>Yerba Buena Gardens Festival, August 2026</figcaption></figure>
+<figure><img src="/images/ybgf-2026-11.jpg" alt="Drums at Yerba Buena Gardens Festival" /><figcaption>Yerba Buena Gardens Festival, August 2026</figcaption></figure>
+<figure><img src="/images/ybgf-2026-8.jpg" alt="Vox Jaguar organ with a red rose on top" /><figcaption>Yerba Buena Gardens Festival, August 2026</figcaption></figure>
+<figure><img src="/images/ybgf-2026-7.jpg" alt="Camilo y los Cruzers on stage, black and white" /><figcaption>Yerba Buena Gardens Festival, August 2026</figcaption></figure>
+{{< /gallery >}}
+
+## More
+
 {{< gallery >}}
 <figure><img src="/images/band_hard.JPG" alt="Camilo y los Cruzers performing" /><figcaption>Photo by Jazmin Morelos</figcaption></figure>
 <figure><img src="/images/band_laughing.JPG" alt="Camilo y los Cruzers laughing together" /><figcaption>Photo by Jazmin Morelos</figcaption></figure>

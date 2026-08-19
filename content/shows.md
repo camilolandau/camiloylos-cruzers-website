@@ -31,6 +31,10 @@ title: "Upcoming Shows"
 
 ![Yerba Buena Gardens Festival — Camilo y los Cruzers](/images/YBCF.png)
 
+![Camilo Landau deep in a guitar solo at Yerba Buena Gardens Festival](/images/ybgf-2026-9.jpg)
+
+![Drums at Yerba Buena Gardens Festival](/images/ybgf-2026-11.jpg)
+
 ## Private Event
 *   **Date:** August 16th, 2026
 *   **Location:** Alameda, CA (private event)
