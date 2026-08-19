@@ -27,3 +27,8 @@
   name = "One Sheet"
   pageRef = "onesheet"
   weight = 50
+
+[[main]]
+  name = "Press"
+  pageRef = "press"
+  weight = 45

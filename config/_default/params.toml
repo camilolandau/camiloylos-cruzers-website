@@ -5,6 +5,10 @@ description = "Camilo y los Cruzers - exploring the intersections of Latin music
 # Color scheme (matches assets/css/schemes/camilo.css)
 colorScheme = "camilo"
 
+# Press page: hi-res master downloads (Google Drive folder, all three tracks).
+# Button only renders when this is set.
+press_dl_all = "https://drive.google.com/drive/folders/1y6h6udOucyUcz8_utcQZBwxQvI2h4fiT?usp=sharing"
+
 # Homepage layout
 [homepage]
   layout = "page"

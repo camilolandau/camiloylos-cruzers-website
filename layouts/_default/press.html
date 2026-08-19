@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Camilo y los Cruzers — Press</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Bitter:wght@700&display=swap" rel="stylesheet">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'DM Sans', sans-serif; background: #faf6f1; color: #1a1a1a; line-height: 1.6; }
+.press-page { max-width: 900px; margin: 0 auto; padding: 40px 24px; }
+
+.header { text-align: center; margin-bottom: 40px; }
+.header h1 { font-family: 'Bitter', serif; font-size: 2.4em; color: #b42814; margin-bottom: 8px; }
+.header .tagline { font-size: 1.1em; color: #555; font-style: italic; }
+
+.hero-photo { width: 100%; border-radius: 12px; margin-bottom: 12px; }
+.photo-credit { display: block; text-align: center; font-size: 0.8em; color: #999; margin-bottom: 40px; }
+
+section { margin-bottom: 48px; }
+h2 { font-family: 'Bitter', serif; font-size: 1.5em; color: #203e26; margin-bottom: 20px; }
+
+.bio p { margin-bottom: 12px; font-size: 1.05em; color: #333; }
+
+/* Quotes */
+.quote-block { background: #fff; border: 1px solid #e8e0d8; border-radius: 10px; padding: 28px 32px; }
+.quote-row { display: flex; align-items: center; gap: 20px; }
+.quote-row + .quote-row { margin-top: 24px; padding-top: 24px; border-top: 1px solid #e8e0d8; }
+.quote-row img { height: 44px; width: auto; flex-shrink: 0; }
+blockquote { border-left: 3px solid #b42814; padding-left: 16px; margin: 0; font-style: italic; color: #333; line-height: 1.7; }
+.attribution { margin-top: 8px; font-size: 0.9em; color: #555; }
+.attribution a { color: #b42814; }
+
+/* Tracks */
+.track { background: #fff; border: 1px solid #e8e0d8; border-radius: 10px; padding: 22px 26px; margin-bottom: 14px; }
+.track .title { font-family: 'Bitter', serif; font-size: 1.2em; margin-bottom: 4px; }
+.track .desc { font-size: 0.95em; color: #666; margin-bottom: 12px; }
+.track .links { display: flex; flex-wrap: wrap; gap: 8px; }
+.track .links a { font-size: 0.85em; text-decoration: none; color: #1a1a1a; background: #faf6f1; border: 1px solid #e8e0d8; border-radius: 6px; padding: 6px 12px; transition: border-color 0.2s; }
+.track .links a:hover { border-color: #b42814; }
+.track .links a.dl { background: #b42814; color: #fff; border-color: #b42814; font-weight: 500; }
+
+.all-platforms { display: flex; flex-wrap: wrap; gap: 12px; }
+.all-platforms a { display: inline-flex; align-items: center; background: #fff; border: 1px solid #e8e0d8; border-radius: 8px; padding: 10px 18px; text-decoration: none; color: #1a1a1a; font-weight: 500; font-size: 0.95em; transition: border-color 0.2s; }
+.all-platforms a:hover { border-color: #b42814; }
+
+.dl-banner { display: flex; align-items: center; justify-content: space-between; gap: 20px; background: #203e26; border-radius: 10px; padding: 22px 26px; margin-bottom: 20px; }
+.dl-banner-title { font-family: 'Bitter', serif; font-size: 1.15em; color: #fff; }
+.dl-banner-sub { font-size: 0.88em; color: #a8c4ad; margin-top: 2px; }
+.dl-all { display: inline-block; background: #7ee787; color: #14301a; padding: 12px 26px; border-radius: 8px; text-decoration: none; font-weight: 700; white-space: nowrap; }
+.dl-all:hover { background: #6bd475; }
+
+/* Facts */
+.facts { background: #fff; border: 1px solid #e8e0d8; border-radius: 10px; padding: 24px 28px; }
+.facts dl { display: grid; grid-template-columns: 160px 1fr; gap: 10px 16px; font-size: 0.95em; }
+.facts dt { font-weight: 700; color: #555; }
+.facts dd { color: #333; }
+
+/* Band */
+.musician-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; }
+.musician { background: #fff; border: 1px solid #e8e0d8; border-radius: 10px; padding: 16px; }
+.musician .name { font-weight: 700; }
+.musician .role { font-size: 0.85em; color: #777; }
+.musician .credits { font-size: 0.8em; color: #999; margin-top: 4px; }
+
+.contact { background: #203e26; color: #fff; border-radius: 12px; padding: 32px; text-align: center; }
+.contact h2 { color: #fff; }
+.contact a { color: #7ee787; }
+.contact .row { margin-bottom: 8px; }
+.contact .label { font-size: 0.8em; text-transform: uppercase; letter-spacing: 1px; color: #aaa; }
+
+@media (max-width: 600px) {
+  .dl-banner { flex-direction: column; align-items: flex-start; }
+  .quote-row { flex-direction: column; align-items: flex-start; gap: 12px; }
+  .facts dl { grid-template-columns: 1fr; gap: 4px 0; }
+  .facts dt { margin-top: 10px; }
+}
+</style>
+</head>
+<body>
+<div class="press-page">
+
+<div class="header">
+  <h1>Camilo y los Cruzers</h1>
+  <p class="tagline">Press &amp; Radio Kit — <em>Descargas Rockeadas</em></p>
+</div>
+
+<img src="/images/ybgf-2026-4.jpg" alt="Camilo Landau on stage at Yerba Buena Gardens Festival with the San Francisco skyline behind him" class="hero-photo">
+<span class="photo-credit">Yerba Buena Gardens Festival, August 2026</span>
+
+<section class="bio">
+  <h2>About</h2>
+  <p>Camilo y los Cruzers is a project born from the mission to explore the rich intersections of Latin and Black music. The name invokes <em>cruzando fronteras</em> — crossing borders — and cruising through historic periods of cultural mixing, from the lowrider era of Chicano Soul to modern-day psychedelia.</p>
+  <p>Led by Grammy-nominated multi-instrumentalist and producer <strong>Camilo Landau</strong>, the project breaks down barriers by inviting a modular, all-star collective of musicians from distinct communities to collaborate in an open, improvisational setting.</p>
+  <p>The resulting sound is a vibrant, sun-drenched journey through Afro-Cuban Mambo, indie surf-rock, and experimental textures — kinetic, sophisticated soundscapes where the destination is unknown, held together by deep rhythmic complexity and soaring, nostalgic melodies.</p>
+  <p><em>Descargas Rockeadas</em> was recorded live in one take as part of the Sala Sessions in Alameda, California — no overdubs, no click track, no safety net. Produced by many-time Grammy-nominated producer <strong>Greg Landau</strong>.</p>
+</section>
+
+<section>
+  <h2>Press</h2>
+  <div class="quote-block">
+    <div class="quote-row">
+      <a href="https://www.npr.org/2026/08/05/nx-s1-5919629/anas-summer-playlist"><img src="/images/heard-it-on-npr.png" alt="Heard it on NPR"></a>
+      <div>
+        <blockquote>"A curious, very interesting, a lot of fun rhythmic interplay... when he sent me the track, I just immediately knew I had to find a place for this."</blockquote>
+        <p class="attribution">— <strong>Felix Contreras</strong>, NPR Alt.Latino (<a href="https://www.npr.org/2026/08/05/nx-s1-5919629/anas-summer-playlist">Listen</a>)</p>
+      </div>
+    </div>
+    <div class="quote-row">
+      <a href="https://www.kalw.org/kalw-music/2026-08-13/yerba-buena-festival-where-you-can-still-stumble-onto-music-poetry-and-magic"><img src="/images/kalw-logo.webp" alt="KALW Public Media"></a>
+      <div>
+        <blockquote>"Bay Area musical heavyweight"</blockquote>
+        <p class="attribution">— <strong>Stephanie Reist</strong>, KALW Public Media (<a href="https://www.kalw.org/kalw-music/2026-08-13/yerba-buena-festival-where-you-can-still-stumble-onto-music-poetry-and-magic">Read</a>)</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>The Music</h2>
+
+  {{ with .Site.Params.press_dl_all }}
+  <div class="dl-banner">
+    <div>
+      <div class="dl-banner-title">Hi-res masters — all three tracks</div>
+      <div class="dl-banner-sub">WAV, mastered for radio and DJ use</div>
+    </div>
+    <a class="dl-all" href="{{ . }}">Download</a>
+  </div>
+  {{ end }}
+
+  <div class="track">
+    <div class="title">1. Descarga Rockeada</div>
+    <div class="desc">Afro-Cuban mambo meets surf-rock guitar. The one Alt.Latino played.</div>
+    <div class="links">
+      <a href="https://open.spotify.com/track/4uECd1DpBiItfhe0tOosvu">Spotify</a>
+      <a href="https://music.apple.com/us/album/descarga-rockeada/6774178739?i=6774178740">Apple Music</a>
+      <a href="https://www.pandora.com/artist/camilo-y-los-cruzers/descarga-rockeada/ALnJwhZc4kJdjcP">Pandora</a>
+      <a href="https://camiloyloscruzers.bandcamp.com/track/descarga-rockeada">Bandcamp</a>
+      <a href="https://onerpm.link/descargarockeada">All platforms</a>
+    </div>
+  </div>
+
+  <div class="track">
+    <div class="title">2. Severance Mambo</div>
+    <div class="desc">Slower, darker, more psychedelic. Mambo bones under a haze.</div>
+    <div class="links">
+      <a href="https://open.spotify.com/track/6Xv6ul7mgOPi6BcBrCZrh5">Spotify</a>
+      <a href="https://music.apple.com/us/album/severance-mambo/6789299259?i=6789299260">Apple Music</a>
+      <a href="https://www.pandora.com/artist/camilo-y-los-cruzers/severance-mambo/ALPkf7pjznbtrlP">Pandora</a>
+      <a href="https://camiloyloscruzers.bandcamp.com/track/severance-mambo">Bandcamp</a>
+      <a href="https://onerpm.link/Severance">All platforms</a>
+    </div>
+  </div>
+
+  <div class="track">
+    <div class="title">3. Psychedelic Chicken Feet</div>
+    <div class="desc">Karl Perazzo announces the title through his conga mic, then it goes off the rails. Funkiest of the three.</div>
+    <div class="links">
+      <a href="https://open.spotify.com/artist/6twdfmUnnqz2HEASQxbTCU">Spotify</a>
+      <a href="https://music.apple.com/us/artist/camilo-y-los-cruzers/6773518724">Apple Music</a>
+      <a href="https://www.pandora.com/artist/camilo-y-los-cruzers/AR2fcpw7tZtV6zw">Pandora</a>
+      <a href="https://camiloyloscruzers.bandcamp.com/track/psychedelic-chicken-feet">Bandcamp</a>
+      <a href="https://onerpm.link/chickenfeet">All platforms</a>
+    </div>
+  </div>
+
+</section>
+
+<section>
+  <h2>Listen / Follow</h2>
+  <div class="all-platforms">
+    <a href="https://open.spotify.com/artist/6twdfmUnnqz2HEASQxbTCU">Spotify</a>
+    <a href="https://music.apple.com/us/artist/camilo-y-los-cruzers/6773518724">Apple Music</a>
+    <a href="https://www.pandora.com/artist/camilo-y-los-cruzers/AR2fcpw7tZtV6zw">Pandora</a>
+    <a href="https://camiloyloscruzers.bandcamp.com">Bandcamp</a>
+    <a href="https://tidal.com/album/528699420">Tidal</a>
+    <a href="https://onerpm.link/descargarockeada">OneRPM (all platforms)</a>
+  </div>
+</section>
+
+<section>
+  <h2>Release Facts</h2>
+  <div class="facts">
+    <dl>
+      <dt>Artist</dt><dd>Camilo y los Cruzers</dd>
+      <dt>Release</dt><dd><em>Descargas Rockeadas</em></dd>
+      <dt>Format</dt><dd>12" 45 RPM vinyl + digital</dd>
+      <dt>Label</dt><dd>Round Whirled Records</dd>
+      <dt>Producer</dt><dd>Greg Landau</dd>
+      <dt>Recorded</dt><dd>Live in one take, the Sala Sessions — Alameda, CA</dd>
+      <dt>Genre</dt><dd>Afro-Cuban funk, Latin alternative, psychedelic soul, instrumental</dd>
+      <dt>Year</dt><dd>2026</dd>
+    </dl>
+  </div>
+</section>
+
+<section>
+  <h2>The Band</h2>
+  <div class="musician-list">
+    <div class="musician">
+      <div class="name">Camilo Landau</div>
+      <div class="role">Guitar, Bandleader</div>
+      <div class="credits">Grammy-nominated</div>
+    </div>
+    <div class="musician">
+      <div class="name">Karl Perazzo</div>
+      <div class="role">Congas, Percussion</div>
+      <div class="credits">Santana</div>
+    </div>
+    <div class="musician">
+      <div class="name">Darian Gray</div>
+      <div class="role">Drums</div>
+      <div class="credits">Booker T, Fantastic Negrito</div>
+    </div>
+    <div class="musician">
+      <div class="name">Jeremiah Haynes</div>
+      <div class="role">Farfisa Organ, Synth Bass</div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Photos</h2>
+  <p style="margin-bottom: 16px; color: #555;">Full-resolution photos available on the <a href="/photos" style="color:#b42814;">Photos page</a> — right-click to save, or email for a zip.</p>
+</section>
+
+<div class="contact">
+  <h2>Contact</h2>
+  <div class="row"><span class="label">Management</span><br>Cindy Clawford — <a href="mailto:cindy.clawford@icloud.com">cindy.clawford@icloud.com</a></div>
+  <div class="row"><span class="label">Artist</span><br>Camilo Landau — <a href="mailto:camilito@gmail.com">camilito@gmail.com</a> · 415-203-7304</div>
+  <div class="row"><span class="label">Label</span><br>Round Whirled Records — <a href="mailto:roundwhirledrecords@gmail.com">roundwhirledrecords@gmail.com</a></div>
+  <div class="row"><span class="label">One Sheet</span><br><a href="/onesheet">camiloyloscruzers.com/onesheet</a></div>
+</div>
+
+</div>
+</body>
+</html>
