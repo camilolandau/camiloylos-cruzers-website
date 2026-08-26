@@ -16,6 +16,13 @@ body { font-family: 'DM Sans', sans-serif; background: #faf6f1; color: #1a1a1a; 
 .header .tagline { font-size: 1.1em; color: #555; font-style: italic; }
 
 .hero-photo { width: 100%; border-radius: 12px; margin-bottom: 12px; }
+
+/* Press photo grid */
+.photo-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+.photo-grid figure { margin: 0; background: #fff; border: 1px solid #e8e0d8; border-radius: 10px; overflow: hidden; }
+.photo-grid img { width: 100%; aspect-ratio: 3/2; object-fit: cover; display: block; transition: opacity 0.2s; }
+.photo-grid a:hover img { opacity: 0.85; }
+.photo-grid figcaption { padding: 10px 14px; font-size: 0.8em; color: #888; }
 .photo-credit { display: block; text-align: center; font-size: 0.8em; color: #999; margin-bottom: 40px; }
 
 section { margin-bottom: 48px; }
@@ -223,7 +230,25 @@ blockquote { border-left: 3px solid #b42814; padding-left: 16px; margin: 0; font
 
 <section>
   <h2>Photos</h2>
-  <p style="margin-bottom: 16px; color: #555;">Full-resolution photos available on the <a href="/photos" style="color:#b42814;">Photos page</a> — right-click to save, or email for a zip.</p>
+  <p style="margin-bottom: 20px; color: #555;">Cleared for editorial use. Click any image for full resolution, or <a href="/photos" style="color:#b42814;">see the full gallery</a>.</p>
+  <div class="photo-grid">
+    <figure>
+      <a href="/images/ybgf-2026-3.jpg"><img src="/images/ybgf-2026-3.jpg" alt="Camilo Landau leaning back mid-song at Yerba Buena Gardens Festival"></a>
+      <figcaption>Yerba Buena Gardens Festival, Aug 2026</figcaption>
+    </figure>
+    <figure>
+      <a href="/images/ybgf-2026-9.jpg"><img src="/images/ybgf-2026-9.jpg" alt="Camilo Landau deep in a guitar solo"></a>
+      <figcaption>Yerba Buena Gardens Festival, Aug 2026</figcaption>
+    </figure>
+    <figure>
+      <a href="/images/ybgf-2026-6.jpg"><img src="/images/ybgf-2026-6.jpg" alt="Camilo Landau trading off with hand percussion on stage"></a>
+      <figcaption>Yerba Buena Gardens Festival, Aug 2026</figcaption>
+    </figure>
+    <figure>
+      <a href="/images/ybgf-2026-5.jpg"><img src="/images/ybgf-2026-5.jpg" alt="Keys and guitar onstage with the San Francisco skyline behind"></a>
+      <figcaption>Yerba Buena Gardens Festival, Aug 2026</figcaption>
+    </figure>
+  </div>
 </section>
 
 <div class="contact">
