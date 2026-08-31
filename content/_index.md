@@ -31,6 +31,18 @@ Camilo y los Cruzers is the latest project from quixotic multi-instrumentalist [
       <p style="margin-top: 8px; font-size: 0.9em; color: #555;">— <strong>Stephanie Reist</strong>, KALW Public Media (<a href="https://www.kalw.org/kalw-music/2026-08-13/yerba-buena-festival-where-you-can-still-stumble-onto-music-poetry-and-magic" style="color: #b42814;">Read</a>)</p>
     </div>
   </div>
+  <div style="margin-top: 24px; padding-top: 24px; border-top: 1px solid #e8e0d8; display: flex; align-items: center; gap: 20px;">
+    <a href="https://www.solarlatinclub.com/camilo-y-los-cruzers-psychedelic-chicken-feet/">
+      <img src="/images/solar-latin-club-logo.png" alt="Solar Latin Club" style="height: 40px; width: auto;">
+    </a>
+    <div>
+      <blockquote style="border-left: 3px solid #b42814; padding-left: 16px; margin: 0; font-style: italic; color: #333; line-height: 1.7;">
+        "Es música de conversación entre músicos, sin red de seguridad ni segundas tomas."
+      </blockquote>
+      <p style="margin-top: 6px; padding-left: 19px; font-size: 0.85em; color: #777;">"This is music of conversation between musicians, with no safety net and no second takes."</p>
+      <p style="margin-top: 8px; font-size: 0.9em; color: #555;">— <strong>DJ El Chino</strong>, Solar Latin Club (<a href="https://www.solarlatinclub.com/camilo-y-los-cruzers-psychedelic-chicken-feet/" style="color: #b42814;">Read</a>)</p>
+    </div>
+  </div>
 </div>
 
 ---
