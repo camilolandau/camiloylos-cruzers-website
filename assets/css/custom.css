@@ -320,3 +320,211 @@ strong {
     grid-template-columns: 1fr;
   }
 }
+
+/* Record postcard landing page */
+.record-page {
+  --paper: #fff9e8;
+  --ink: #262519;
+  --olive: #3f4a2a;
+  --rule: #d3c7a5;
+  --ochre: #ffda6e;
+  max-width: 58rem;
+  margin: 1.25rem auto 2rem;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid var(--rule);
+  border-radius: 0.75rem;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.record-page h1,
+.record-page h2 {
+  color: inherit;
+  line-height: 1.06;
+}
+
+.record-page h1 {
+  margin: 0;
+  font-size: clamp(2rem, 6vw, 4.5rem);
+}
+
+.record-page h2 {
+  font-size: clamp(1.5rem, 3vw, 2rem);
+}
+
+.record-page p {
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.record-page a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+.record-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.65fr);
+  align-items: center;
+  gap: clamp(1rem, 4vw, 2.5rem);
+  padding: clamp(1.25rem, 4vw, 2.75rem);
+  background: var(--ochre);
+}
+
+.record-hero img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--ink);
+  box-shadow: 4px 4px 0 var(--ink);
+}
+
+.record-page .record-artist {
+  margin-bottom: 0.38rem;
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+
+.record-welcome {
+  max-width: 28ch;
+  margin-top: 0.65rem;
+}
+
+.record-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.record-panel,
+.record-more {
+  padding: clamp(1.25rem, 3.5vw, 2rem);
+}
+
+.record-panel + .record-panel {
+  border-left: 1px solid var(--rule);
+}
+
+.record-signup p {
+  margin: 0.65rem 0 0.9rem;
+}
+
+.record-signup form.formkit-form {
+  width: 100%;
+  margin: 0;
+}
+
+.record-page .record-signup .formkit-form > [data-style] {
+  padding: 0 !important;
+}
+
+.record-page .record-signup .formkit-fields {
+  gap: 0.5rem;
+  margin: 0 !important;
+}
+
+.record-page .record-signup .formkit-field,
+.record-page .record-signup .formkit-submit {
+  margin: 0 !important;
+}
+
+.record-page .record-signup .formkit-input,
+.record-page .record-signup .formkit-submit {
+  min-height: 44px;
+  font-size: 1rem;
+}
+
+.record-page .record-signup .formkit-submit {
+  background-color: var(--olive) !important;
+}
+
+.record-page .record-signup .formkit-submit span {
+  color: var(--paper) !important;
+  font-weight: 700;
+}
+
+.record-page .record-signup-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--olive);
+  font-size: 0.875rem;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.record-platforms,
+.record-more ul {
+  list-style: none;
+  padding: 0;
+  margin: 0.9rem 0 0;
+}
+
+.record-platforms {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.55rem;
+}
+
+.record-platforms a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0.5rem;
+  border: 1px solid var(--olive);
+  border-radius: 0.3rem;
+  color: var(--olive);
+  font-size: 1rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+.record-platforms a:hover {
+  background: var(--olive);
+  color: var(--paper);
+}
+
+.record-more {
+  background: var(--olive);
+  color: var(--paper);
+}
+
+.record-page .record-more h2 {
+  color: var(--paper) !important;
+}
+
+.record-more ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.25rem;
+}
+
+.record-page .record-more a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--paper) !important;
+  font-size: 1rem;
+  text-decoration: underline;
+  text-decoration-color: currentColor;
+  text-underline-offset: 0.2em;
+}
+
+@media (max-width: 42rem) {
+  .record-actions {
+    grid-template-columns: 1fr;
+  }
+
+  .record-panel + .record-panel {
+    border-top: 1px solid var(--rule);
+    border-left: 0;
+  }
+}
+
+@media (max-width: 30rem) {
+  .record-hero {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2.2fr);
+  }
+}

@@ -1,0 +1,46 @@
+{{ define "main" }}
+  <article class="record-page">
+    <header class="record-hero">
+      <img
+        src="{{ "images/descarga-rockeada-cover-web.webp" | relURL }}"
+        width="1000"
+        height="1000"
+        alt="Cristina Ibarra’s illustration of the four Sala Sessions musicians">
+      <div>
+        <p class="record-artist">Camilo y los Cruzers</p>
+        <h1>{{ .Title }}</h1>
+        <p class="record-welcome">Thanks for bringing this record home. We made it live in a living room in Alameda.</p>
+      </div>
+    </header>
+
+    <div class="record-actions">
+      <section class="record-panel record-signup" aria-labelledby="record-signup-title">
+        <h2 id="record-signup-title">Stay in the loop</h2>
+        <p>Get emails about new music, live videos, and Bay Area shows.</p>
+        {{ .Content }}
+        <a class="record-signup-link" href="https://camilo-y-los-cruzers-2.kit.com/295eed51c5">Open the signup form</a>
+      </section>
+
+      <section class="record-panel" aria-labelledby="record-listen-title">
+        <h2 id="record-listen-title">Listen to the Sala Sessions</h2>
+        <ul class="record-platforms">
+          <li><a href="https://camiloyloscruzers.bandcamp.com/">Bandcamp</a></li>
+          <li><a href="https://open.spotify.com/artist/6twdfmUnnqz2HEASQxbTCU">Spotify</a></li>
+          <li><a href="https://music.apple.com/us/artist/camilo-y-los-cruzers/6773518724">Apple Music</a></li>
+          <li><a href="https://www.pandora.com/artist/camilo-y-los-cruzers/AR2fcpw7tZtV6zw">Pandora</a></li>
+        </ul>
+      </section>
+    </div>
+
+    <section class="record-more" aria-labelledby="record-more-title">
+      <h2 id="record-more-title">More from the Cruzers</h2>
+      <ul>
+        <li><a href="https://instagram.com/camilitocamilon">Instagram</a></li>
+        <li><a href="https://www.threads.net/@camiloylos_cruzers">Threads</a></li>
+        <li><a href="https://www.youtube.com/watch?v=AWMb6_KqzlA">Watch live at Point Arena</a></li>
+        <li><a href="{{ "shows/" | relURL }}">Shows</a></li>
+        <li><a href="{{ "descarga-rockeada-liner-notes.pdf" | relURL }}">Liner notes (PDF)</a></li>
+      </ul>
+    </section>
+  </article>
+{{ end }}
