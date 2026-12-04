@@ -7,13 +7,21 @@
 {{ $artwork := .Get "artwork" | default "big" }}
 {{ $title := .Get "title" | default "Camilo y los Cruzers on Bandcamp" }}
 {{ $url := .Get "url" | default "https://roundwhirledrecords.bandcamp.com" }}
+{{ $package := .Get "package" }}
+{{ $buyLabel := .Get "buy_label" | default "Order on Bandcamp" }}
 {{ $height := "120" }}
+{{ if $package }}
+  {{ $height = "215" }}
+{{ end }}
 {{ if eq $artwork "big" }}
   {{ $height = "470" }}
 {{ end }}
 {{ if eq $size "small" }}
   {{ $height = "42" }}
 {{ end }}
-<iframe title="{{ $title }}" loading="lazy" style="border: 0; width: 100%; height: {{ $height }}px;" src="https://bandcamp.com/EmbeddedPlayer/{{ $type }}={{ $id }}/size={{ $size }}/bgcol={{ $bgcol }}/linkcol={{ $linkcol }}/tracklist={{ $tracklist }}/artwork={{ $artwork }}/transparent=true/" seamless>
+{{ with $package }}
+  <p><a class="bandcamp-order" href="{{ printf "%s#package-price-%s" $url . }}">{{ $buyLabel }}</a></p>
+{{ end }}
+<iframe title="{{ $title }}" loading="lazy" style="border: 0; width: 100%; height: {{ $height }}px;" src="https://bandcamp.com/EmbeddedPlayer/{{ $type }}={{ $id }}/size={{ $size }}/bgcol={{ $bgcol }}/linkcol={{ $linkcol }}/tracklist={{ $tracklist }}/artwork={{ $artwork }}/{{ with $package }}package={{ . }}/{{ end }}transparent=true/" seamless>
   <a href="{{ $url }}">{{ $title }}</a>
 </iframe>

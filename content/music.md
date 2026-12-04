@@ -2,9 +2,27 @@
 title: "Music"
 ---
 
-[Listen to *Descargas Rockeadas* and order the 12″ vinyl on Bandcamp](https://camiloyloscruzers.bandcamp.com/album/descargas-rockeadas)
+## *Descargas Rockeadas*
+
+{{< bandcamp id="1775195606" type="album" artwork="small" package="1191813647" title="Listen to Descargas Rockeadas on Bandcamp" url="https://camiloyloscruzers.bandcamp.com/album/descargas-rockeadas" buy_label="Order green vinyl on Bandcamp" >}}
 
 [Spotify](https://open.spotify.com/artist/6twdfmUnnqz2HEASQxbTCU) · [Apple Music](https://music.apple.com/us/artist/camilo-y-los-cruzers/6773518724) · [Pandora](https://www.pandora.com/artist/camilo-y-los-cruzers/ALPkf7pjznbtrlP)
+
+---
+
+## Videos
+
+### Psychedelic Chicken Feet
+
+{{< youtube id="kFayBG8qzCQ" title="Psychedelic Chicken Feet by Camilo y los Cruzers" loading="lazy" >}}
+
+[Watch Psychedelic Chicken Feet on YouTube](https://www.youtube.com/watch?v=kFayBG8qzCQ)
+
+### Descarga Rockeada
+
+{{< youtube id="W2zPwO0_HeI" title="Descarga Rockeada by Camilo y los Cruzers" loading="lazy" >}}
+
+[Watch Descarga Rockeada on YouTube](https://www.youtube.com/watch?v=W2zPwO0_HeI)
 
 ---
 

@@ -104,6 +104,28 @@ article a:not(.btn) {
   text-decoration-color: rgba(210, 88, 36, 0.4);
 }
 
+article a.bandcamp-order {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0.5rem 1rem;
+  border-radius: 0.35rem;
+  background: #3f4a2a;
+  color: #fff9e8;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+article a.bandcamp-order:hover {
+  background: #303b20;
+  color: #fff9e8;
+}
+
+article a.bandcamp-order:focus-visible {
+  outline: 2px solid #3f4a2a;
+  outline-offset: 3px;
+}
+
 /* =============================================
    SOCIAL LINK ICONS
    ============================================= */

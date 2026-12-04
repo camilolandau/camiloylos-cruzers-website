@@ -2,6 +2,14 @@
 title: "Camilo y los Cruzers"
 ---
 
+## *Descargas Rockeadas* on vinyl
+
+Three live takes from the Sala Sessions, pressed on 180g opaque green vinyl at 45 RPM.
+
+{{< bandcamp id="1775195606" type="album" artwork="small" package="1191813647" title="Listen to Descargas Rockeadas on Bandcamp" url="https://camiloyloscruzers.bandcamp.com/album/descargas-rockeadas" buy_label="Order green vinyl on Bandcamp" >}}
+
+---
+
 ![Camilo y los Cruzers - Living Room Selfie](/images/band_living_room_selfie.jpeg)
 
 Camilo y los Cruzers is the latest project from quixotic multi-instrumentalist [Camilo Landau](https://camilolandau.com), exploring the intersections of Latin music and Black music with an all-star lineup of renowned musicians. Camilo y los Cruzers attempts to break down some of the barriers between Latin and Black music communities by explicitly inviting musicians from distinct communities to collaborate in an open creative setting. The name invokes cruzando fronteras – crossing borders – and cruising through historic periods when Black and Latin mixed such as the lowrider era of Chicano Soul.
@@ -47,13 +55,9 @@ Camilo y los Cruzers is the latest project from quixotic multi-instrumentalist [
 
 ---
 
-## *Descargas Rockeadas* — Out Now
+## *Descargas Rockeadas* on streaming platforms
 
 Three live descargas featuring Karl Perazzo (Santana), Darian Gray, and Jeremiah Haynes — recorded in one take. No overdubs, no safety net.
-
-[Order the 12″ vinyl on Bandcamp](https://camiloyloscruzers.bandcamp.com/album/descargas-rockeadas) · [All Platforms](/music/)
-
-{{< bandcamp id="1775195606" type="album" artwork="small" title="Listen to Descargas Rockeadas on Bandcamp" url="https://camiloyloscruzers.bandcamp.com/album/descargas-rockeadas" >}}
 
 **Descarga Rockeada** — [Spotify](https://open.spotify.com/track/4uECd1DpBiItfhe0tOosvu) · [Apple Music](https://music.apple.com/us/album/descarga-rockeada/6774178739?i=6774178740) · [Bandcamp](https://camiloyloscruzers.bandcamp.com/track/descarga-rockeada)
 
