@@ -104,6 +104,66 @@ article a:not(.btn) {
   text-decoration-color: rgba(210, 88, 36, 0.4);
 }
 
+.vinyl-feature-wrap {
+  container-type: inline-size;
+}
+
+.vinyl-feature {
+  display: grid;
+  overflow: hidden;
+  border: 1px solid #decba6;
+  border-radius: 0.75rem;
+  background: #fff9e8;
+}
+
+.vinyl-feature img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0;
+  border-radius: 0;
+}
+
+.vinyl-feature-info {
+  min-width: 0;
+  padding: clamp(1rem, 3cqi, 2rem);
+}
+
+.vinyl-feature-info h2 {
+  margin: 0;
+  font-size: clamp(1.65rem, 5cqi, 2.75rem);
+  line-height: 1.05;
+}
+
+.vinyl-feature-info p {
+  margin: 0.5rem 0;
+  line-height: 1.45;
+}
+
+.vinyl-feature-info .vinyl-feature-format {
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.vinyl-feature .bandcamp-order {
+  margin-top: 0.4rem;
+}
+
+.vinyl-feature-player {
+  margin-top: 0.9rem;
+}
+
+.vinyl-feature-player iframe {
+  display: block;
+}
+
+@container (min-width: 34rem) {
+  .vinyl-feature {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+    align-items: center;
+  }
+}
+
 article a.bandcamp-order {
   display: inline-flex;
   align-items: center;

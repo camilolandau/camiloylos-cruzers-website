@@ -2,11 +2,9 @@
 title: "Camilo y los Cruzers"
 ---
 
-## *Descargas Rockeadas* on vinyl
-
-Three live takes from the Sala Sessions, pressed on 180g opaque green vinyl at 45 RPM.
-
-{{< bandcamp id="1775195606" type="album" artwork="small" package="1191813647" title="Listen to Descargas Rockeadas on Bandcamp" url="https://camiloyloscruzers.bandcamp.com/album/descargas-rockeadas" buy_label="Order green vinyl on Bandcamp" >}}
+{{< vinyl-feature >}}
+{{< bandcamp id="1775195606" type="album" size="small" artwork="none" title="Listen to Descargas Rockeadas on Bandcamp" url="https://camiloyloscruzers.bandcamp.com/album/descargas-rockeadas" >}}
+{{< /vinyl-feature >}}
 
 ---
 
