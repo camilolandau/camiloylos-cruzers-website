@@ -3,8 +3,6 @@ title: "Music"
 ---
 
 {{< vinyl-feature >}}
-{{< bandcamp id="1775195606" type="album" size="small" artwork="none" title="Listen to Descargas Rockeadas on Bandcamp" url="https://camiloyloscruzers.bandcamp.com/album/descargas-rockeadas" >}}
-{{< /vinyl-feature >}}
 
 [Spotify](https://open.spotify.com/artist/6twdfmUnnqz2HEASQxbTCU) · [Apple Music](https://music.apple.com/us/artist/camilo-y-los-cruzers/6773518724) · [Pandora](https://www.pandora.com/artist/camilo-y-los-cruzers/ALPkf7pjznbtrlP)
 
