@@ -2,6 +2,8 @@
 title: "Music"
 ---
 
+[Listen to *Descargas Rockeadas* and order the 12″ vinyl on Bandcamp](https://camiloyloscruzers.bandcamp.com/album/descargas-rockeadas)
+
 [Spotify](https://open.spotify.com/artist/6twdfmUnnqz2HEASQxbTCU) · [Apple Music](https://music.apple.com/us/artist/camilo-y-los-cruzers/6773518724) · [Pandora](https://www.pandora.com/artist/camilo-y-los-cruzers/ALPkf7pjznbtrlP)
 
 ---
